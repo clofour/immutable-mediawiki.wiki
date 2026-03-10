@@ -12,7 +12,7 @@ A Kubernetes cluster has two main components:
   * **kubelet**: Manager for Pods and containers on a node.
   * **kube-proxy**: Maintainer for network rules on nodes to implement Services.
   * **Container runtime**: Software responsible for running containers.
-<img width="1352" height="649" alt="image" src="https://github.com/user-attachments/assets/20caa139-fa39-4f65-87da-695d4b8633ee" />
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/20caa139-fa39-4f65-87da-695d4b8633ee" />
 
 # Resources
 Resources define the desired state of objects in a cluster. These are the most commonly used resources:
@@ -26,7 +26,7 @@ Resources define the desired state of objects in a cluster. These are the most c
 * **PersistentVolumes** provide persistent storage.
 * **PersistentVolumeClaims** provide access to storage in PersistentVolumes.
 * **Ingress** manages external access to services within the cluster.
-<img width="2048" height="1262" alt="image" src="https://github.com/user-attachments/assets/903d9f43-69f3-4f0c-a45b-2b2e92b7240c" />
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/903d9f43-69f3-4f0c-a45b-2b2e92b7240c" />
 
 # Configuration
 A Kubernetes cluster can be configured in the following ways:
