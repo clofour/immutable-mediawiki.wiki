@@ -29,7 +29,4 @@ Resources define the desired state of objects in a cluster. These are the most c
 <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/903d9f43-69f3-4f0c-a45b-2b2e92b7240c" />
 
 # Configuration
-A Kubernetes cluster can be configured in the following ways:
-* **Manifest files**
-* **Helm**
-* **Kubectl**
+A Kubernetes cluster can be configured with **manifests**, which are YAML or JSON files which describe a resource. **kubectl** can be used to interact with a cluster and apply manifests. **Helm charts** are collections of manifests, and allow for templating.
