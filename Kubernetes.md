@@ -14,9 +14,8 @@ A Kubernetes cluster has two main components:
   * **Container runtime**: Software responsible for running containers.
 <img width="1352" height="649" alt="image" src="https://github.com/user-attachments/assets/20caa139-fa39-4f65-87da-695d4b8633ee" />
 
-# Configuration
-## Manifest
-A Kubernetes manifest is a declarative YAML file which described the desired state of objects in a cluster. It can be used to define the following:
+# Resources
+Resources define the desired state of objects in a cluster. These are the most commonly used resources:
 * **Pods** are the smallest deployable unit and can contain one or more containers.
 * **ReplicaSets** ensure a specified number of identical Pods are running at all times.
 * **Deployments** manage Pods and ReplicaSets.
@@ -28,6 +27,8 @@ A Kubernetes manifest is a declarative YAML file which described the desired sta
 * **PersistentVolumeClaims** provide access to storage in PersistentVolumes.
 * **Ingress** manages external access to services within the cluster.
 
-## Helm
-
-## Kubectl
+# Configuration
+A Kubernetes cluster can be configured in the following ways:
+* **Manifest files**
+* **Helm**
+* **Kubectl**
