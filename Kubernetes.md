@@ -26,6 +26,7 @@ Resources define the desired state of objects in a cluster. These are the most c
 * **PersistentVolumes** provide persistent storage.
 * **PersistentVolumeClaims** provide access to storage in PersistentVolumes.
 * **Ingress** manages external access to services within the cluster.
+<img width="2048" height="1262" alt="image" src="https://github.com/user-attachments/assets/903d9f43-69f3-4f0c-a45b-2b2e92b7240c" />
 
 # Configuration
 A Kubernetes cluster can be configured in the following ways:
