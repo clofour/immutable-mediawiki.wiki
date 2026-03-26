@@ -1,1 +1,1 @@
-TBA
+Packer is a tool for creating machine images with the use of HCL. It integrates with a lot of configuration management tools, such as Ansible or Puppet. Although it can also be used for building container images, Dockerfiles are more appropriate for this purpose as they support layer caching.
