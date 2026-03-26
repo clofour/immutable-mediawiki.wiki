@@ -25,6 +25,7 @@ Resources define the desired state of objects in a cluster. These are the most c
 * **Secrets** are used to store sensitive data securely.
 * **PersistentVolumes** provide persistent storage.
 * **PersistentVolumeClaims** provide access to storage in PersistentVolumes.
+* **StorageClasses** is a type of storage, which can be used in conjunction with a PersistentVolumeClaim to dynamically create a PersistentVolume.
 * **Ingress** manages external access to services within the cluster.
 <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/903d9f43-69f3-4f0c-a45b-2b2e92b7240c" />
 
