@@ -30,3 +30,6 @@ Resources define the desired state of objects in a cluster. These are the most c
 
 # Configuration
 A Kubernetes cluster can be configured with **manifests**, which are YAML or JSON files which describe a resource. **kubectl** can be used to interact with a cluster and apply manifests. **Helm charts** are collections of manifests, and allow for templating.
+
+# Tips and Tricks
+* PersistentVolumes are created automatically when PersistentVolumeClaims and StorageClasses are used in conjunction with eachother.
