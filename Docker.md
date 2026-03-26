@@ -1,1 +1,1 @@
-TBA
+Docker is an open-source application used for building, deploying and running containers.
