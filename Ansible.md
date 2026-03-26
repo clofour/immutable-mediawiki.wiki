@@ -1,1 +1,1 @@
-Ansible is a configuration management tool.
+Ansible is a configuration management tool. It is agentless (it does not require any software to be installed on the remote hosts) and idempotent (runnable multiple times without making any changes).
